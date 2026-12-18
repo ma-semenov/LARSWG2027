@@ -1,0 +1,54 @@
+// This is a example of a clg-file used by LARSWG in batch run to generate climate 
+// for multiple sites. All results will be saved in "Output" directory defined in "Options".
+// A comment line must begin with "//". You can put a comment line anywhere in the file.
+//
+// Each non-comment line contains 6 parameters separated by a space. No "space" symbols are allowed inside parameters.
+//
+// - Path2wgxFile is a full path to the LARS-WG parameter wgx-file
+// - GCMName is the name of a GCM, e.g. ACCESS-ESM1-5,BCC-CSM2-MR,CanESM5,CESM2,CMCC-ESM2,CNRM-CM6-1,GFDL-ESM4,GISS-E2-1-G,
+//                                      HadGEM3-GC31-LL,INM-CM5-0,MIROC6,MPI-ESM1-2-LR,MRI-ESM2-0,TaiESM1,UKESM1-0-LL
+// - Emission is the name of an emission scenario, e.g. ssp126, ssp245, ssp585
+// - Period is a time period for simulation, e.g. baseline, 2021-2040, 2031-2050, 2041-2060, 2051-2070, 2061-2080, 2071-2090, 2081-2100
+// - NumYears is a number of generated years
+// - RandSeed is a random seed, a prime number between 1000 and 10000
+//
+// This file may contain as many lines as needed. 
+//
+// Format: Path2wgxFile,GCMName,Emission,Period,NumYears,RandSeed
+//
+//GFDL-ESM4 baseline
+Z:\LARSWG8\Sitebase\AB.wgx	GFDL-ESM4	ssp585	baseline	5	2777
+Z:\LARSWG8\Sitebase\CF.wgx	GFDL-ESM4	ssp585	baseline	5	5003
+Z:\LARSWG8\Sitebase\DC.wgx	GFDL-ESM4	ssp585	baseline	5	5987
+Z:\LARSWG8\Sitebase\HA.wgx	GFDL-ESM4	ssp585	baseline	5	5743
+Z:\LARSWG8\Sitebase\JO.wgx	GFDL-ESM4	ssp585	baseline	5	6343
+Z:\LARSWG8\Sitebase\JY.wgx	GFDL-ESM4	ssp585	baseline	5	6967
+Z:\LARSWG8\Sitebase\KA.wgx	GFDL-ESM4	ssp585	baseline	5	6997
+Z:\LARSWG8\Sitebase\LL.wgx	GFDL-ESM4	ssp585	baseline	5	7927
+Z:\LARSWG8\Sitebase\MD.wgx	GFDL-ESM4	ssp585	baseline	5	7937
+Z:\LARSWG8\Sitebase\MO.wgx	GFDL-ESM4	ssp585	baseline	5	7333
+Z:\LARSWG8\Sitebase\RR.wgx	GFDL-ESM4	ssp585	baseline	5	7993
+Z:\LARSWG8\Sitebase\SL.wgx	GFDL-ESM4	ssp585	baseline	5	8933
+Z:\LARSWG8\Sitebase\SR.wgx	GFDL-ESM4	ssp585	baseline	5	8753
+Z:\LARSWG8\Sitebase\TR.wgx	GFDL-ESM4	ssp585	baseline	5	9973
+Z:\LARSWG8\Sitebase\TU.wgx	GFDL-ESM4	ssp585	baseline	5	9109
+Z:\LARSWG8\Sitebase\UP.wgx	GFDL-ESM4	ssp585	baseline	5	9883
+Z:\LARSWG8\Sitebase\VI.wgx	GFDL-ESM4	ssp585	baseline	5	6427
+//GFDL-ESM4 ssp585 2041-2060
+Z:\LARSWG8\Sitebase\AB.wgx	GFDL-ESM4	ssp585	2041-2060	5	2777
+Z:\LARSWG8\Sitebase\CF.wgx	GFDL-ESM4	ssp585	2041-2060	5	5003
+Z:\LARSWG8\Sitebase\DC.wgx	GFDL-ESM4	ssp585	2041-2060	5	5987
+Z:\LARSWG8\Sitebase\HA.wgx	GFDL-ESM4	ssp585	2041-2060	5	5743
+Z:\LARSWG8\Sitebase\JO.wgx	GFDL-ESM4	ssp585	2041-2060	5	6343
+Z:\LARSWG8\Sitebase\JY.wgx	GFDL-ESM4	ssp585	2041-2060	5	6967
+Z:\LARSWG8\Sitebase\KA.wgx	GFDL-ESM4	ssp585	2041-2060	5	6997
+Z:\LARSWG8\Sitebase\LL.wgx	GFDL-ESM4	ssp585	2041-2060	5	7927
+Z:\LARSWG8\Sitebase\MD.wgx	GFDL-ESM4	ssp585	2041-2060	5	7937
+Z:\LARSWG8\Sitebase\MO.wgx	GFDL-ESM4	ssp585	2041-2060	5	7333
+Z:\LARSWG8\Sitebase\RR.wgx	GFDL-ESM4	ssp585	2041-2060	5	7993
+Z:\LARSWG8\Sitebase\SL.wgx	GFDL-ESM4	ssp585	2041-2060	5	8933
+Z:\LARSWG8\Sitebase\SR.wgx	GFDL-ESM4	ssp585	2041-2060	5	8753
+Z:\LARSWG8\Sitebase\TR.wgx	GFDL-ESM4	ssp585	2041-2060	5	9973
+Z:\LARSWG8\Sitebase\TU.wgx	GFDL-ESM4	ssp585	2041-2060	5	9109
+Z:\LARSWG8\Sitebase\UP.wgx	GFDL-ESM4	ssp585	2041-2060	5	9883
+Z:\LARSWG8\Sitebase\VI.wgx	GFDL-ESM4	ssp585	2041-2060	5	6427
