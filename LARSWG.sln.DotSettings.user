@@ -1,0 +1,12 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=1eb3f123_002D3cde_002D4c5e_002Db36d_002D325788b686ce/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="GCMsRCPsPeriodScenarios" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.BuildAGrid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.OutputS2toAgMIP&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.BuildGridFromListSites&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.GCMsRCPsPeriodScenarios&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.TransientScenarios4&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.TransientScenarios2&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;NUnit2x::FE932B2C-5A4A-497F-95BE-83BACAB171DC::.NETFramework,Version=v4.8::LARSWG.TestRuns.ELPISScenarios&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
