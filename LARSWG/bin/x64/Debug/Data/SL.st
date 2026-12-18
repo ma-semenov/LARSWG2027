@@ -1,0 +1,11 @@
+[SITE]			
+SL
+[LAT, LON and ALT]	
+37.417	-5.879	34
+[CO2]
+363.8
+[WEATHER FILES]			
+SL.dat
+[FORMAT]			
+YEAR MONTH DAY MIN MAX RAIN SUN			
+[END]			

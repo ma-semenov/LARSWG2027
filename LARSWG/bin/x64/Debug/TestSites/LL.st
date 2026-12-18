@@ -1,0 +1,11 @@
+[SITE]			
+LL
+[LAT, LON and ALT]	
+41.63	0.6	190
+[CO2]
+363.8
+[WEATHER FILES]			
+LL.dat
+[FORMAT]			
+YEAR MONTH DAY MAX MIN RAIN RAD			
+[END]			

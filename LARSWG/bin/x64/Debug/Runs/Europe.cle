@@ -1,0 +1,19 @@
+// This is a example of a cle-file used by LARSWG in multi-run to generate daily climate scenarios
+// for multiple sites in Europe using ELPIS. All results will be save in "Output" directory defined in "Options".
+// A comment line must begin with "//". You can put a comment line anywhere in the file.
+//
+// Each non-comment line contains 9 parameters separated by a space. No "space" symbols are allowed inside parameters.
+// 
+// - Name, Lon, Lat, Alt : a site name (no space allowed) and geographical coordinates (digital degrees, meters)
+// - GCMName is the name of a GCM, e.g. ACCESS-ESM1-5,BCC-CSM2-MR,CanESM5,CESM2,CMCC-ESM2,CNRM-CM6-1,GFDL-ESM4,GISS-E2-1-G,
+//                                      HadGEM3-GC31-LL,INM-CM5-0,MIROC6,MPI-ESM1-2-LR,MRI-ESM2-0,TaiESM1,UKESM1-0-LL
+// - Emission is the name of an emission scenario, e.g. ssp126, ssp245, ssp585
+// - Period is a time period for simulation, e.g. baseline, 2021-2040, 2031-2050, 2041-2060, 2051-2070, 2061-2080, 2071-2090, 2081-2100
+// - NumYears is a number of generated years
+// - RandSeed is a random seed, use a prime number between 1000 and 10000
+//
+// FORMAT: Name Lon Lat Alt CMName Emission Period NumYears RandSeed
+//
+//GFDL-ESM4	ssp585	2041-2060
+RRT	0.00	51.00	128	MIROC6	    ssp585	2041-2060	5	2777
+SLT	-5.88	37.42	34	GFDL-ESM4	ssp585	2041-2060	10	5333
